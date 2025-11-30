@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  site-alex:
+    image: nginx:alpine
+    container_name: site_alex_accueil
+    restart: unless-stopped
+    
+    ports:
+      - "8085:80"
+    
+    volumes:
+      - ./:/usr/share/nginx/html
