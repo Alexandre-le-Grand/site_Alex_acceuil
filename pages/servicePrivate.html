@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes Services Serveur Privé</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 20px;
+        overflow-x: hidden;
+        color: #fff;
+    }
+    header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+    header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+    header p {
+        font-size: 1.2rem;
+        color: rgba(255,255,255,0.85);
+    }
+    .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        width: 100%;
+        max-width: 1200px;
+    }
+    .service-card {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 30px 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+    .service-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        background: rgba(255,255,255,0.15);
+    }
+    .service-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+    .service-desc {
+        font-size: 0.95rem;
+        color: rgba(255,255,255,0.85);
+        line-height: 1.4;
+    }
+    @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+    body {
+        background-size: 400% 400%;
+        animation: gradientShift 20s ease infinite;
+    }
+    @media (max-width: 500px) {
+        header h1 {
+            font-size: 2rem;
+        }
+        .service-card {
+            padding: 25px 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mes Services Serveur Privé</h1>
+    <p>Accédez rapidement à tous vos services privés</p>
+</header>
+
+<div class="services">
+        <!-- Synolofy -->
+    <div class="service-card" onclick="window.location.href ='page-syno.html'">
+        <div class="service-title">Serveur Synology</div>
+        <div class="service-desc">Stockage et partage de fichiers sécurisé dans le cloud privé.</div>
+    </div>
+
+    <!-- Jellyfin -->
+    <div class="service-card" onclick="window.open('https://jellyfin.thomasale.familyds.com', '_blank')">
+        <div class="service-title">Jellyfin</div>
+        <div class="service-desc">Regardez vos films et séries en streaming privé.</div>
+    </div>
+
+    <!-- Portainer -->
+    <div class="service-card" onclick="window.open('https://portainer.thomasale.familyds.com', '_blank')">
+        <div class="service-title">Portainer</div>
+        <div class="service-desc">Gestion simplifiée de vos conteneurs Docker via une interface web.</div>
+    </div>
+
+    <!-- Netdata -->
+    <div class="service-card" onclick="window.open('https://netdata.thomasale.familyds.com', '_blank')">
+        <div class="service-title">Netdata</div>
+        <div class="service-desc">Surveillance en temps réel de la santé et des performances de vos serveurs.</div>
+    </div>
+
+    <!-- Serveur de Jeux -->
+    <div class="service-card" onclick="window.open('#', '_blank')">
+        <div class="service-title">Serveur de Jeux</div>
+        <div class="service-desc">Serveurs dédiés pour vos jeux préférés (Minecraft, etc.).</div>
+    </div>
+
+</div>
+
+</body>
+</html>

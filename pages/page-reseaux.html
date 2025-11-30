@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes Réseaux Sociaux</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 50px 20px;
+        color: #fff;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        background-size: 400% 400%;
+        animation: gradientShift 20s ease infinite;
+        overflow-x: hidden;
+    }
+
+    @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .back-button {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        padding: 10px 15px;
+        font-size: 16px;
+        background-color: rgba(220, 53, 69, 0.8);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: 0.3s;
+        z-index: 10;
+    }
+
+    .back-button:hover {
+        background-color: rgba(167, 29, 42, 0.8);
+    }
+
+    header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        text-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+
+    header p {
+        font-size: 1.2rem;
+        color: rgba(255,255,255,0.85);
+    }
+
+    .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        width: 100%;
+        max-width: 1000px;
+    }
+
+    .service-card {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 30px 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        background: rgba(255,255,255,0.15);
+    }
+
+    .service-icon {
+        font-size: 50px;
+        margin-bottom: 20px;
+        color: #fff;
+    }
+
+    .service-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+
+    .service-desc {
+        font-size: 0.95rem;
+        color: rgba(255,255,255,0.85);
+        line-height: 1.4;
+    }
+
+    @media (max-width: 500px) {
+        header h1 {
+            font-size: 2rem;
+        }
+        .service-card {
+            padding: 25px 15px;
+        }
+        .service-icon {
+            font-size: 40px;
+        }
+    }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>Mes Réseaux Sociaux</h1>
+    <p>Retrouvez-moi sur mes principaux réseaux</p>
+</header>
+
+<div class="services">
+
+    <!-- GitHub -->
+    <div class="service-card" onclick="window.open('https://github.com/Alexandre-le-Grand', '_blank')">
+        <i class="fab fa-github service-icon"></i>
+        <div class="service-title">GitHub</div>
+        <div class="service-desc">Projets de développement et portfolio de code.</div>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="service-card" onclick="window.open('https://www.linkedin.com/in/alexandre-thomas-180/', '_blank')">
+        <i class="fab fa-linkedin service-icon"></i>
+        <div class="service-title">LinkedIn</div>
+        <div class="service-desc">Mon profil professionnel et réseau de contacts.</div>
+    </div>
+
+    <!-- Instagram -->
+    <div class="service-card" onclick="window.open('404error.html', '_blank')">
+        <i class="fab fa-instagram service-icon"></i>
+        <div class="service-title">Instagram</div>
+        <div class="service-desc">Partage de photos et moments personnels.</div>
+    </div>
+
+    <!-- Twitter -->
+    <div class="service-card" onclick="window.location.href='404error.html'">
+        <i class="fab fa-twitter service-icon"></i>
+        <div class="service-title">Twitter</div>
+        <div class="service-desc">Mes tweets et actualités rapides.</div>
+    </div>
+
+    <!-- Discord -->
+    <div class="service-card" onclick="window.open('https://www.linkedin.com/in/alexandre-thomas-180/', '_blank')">
+        <i class="fab fa-discord service-icon"></i>
+        <div class="service-title">Discord</div>
+        <div class="service-desc">Serveur de discussion et communauté.</div>
+    </div>
+
+</div>
+
+</body>
+</html>
